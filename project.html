@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of Space Travel</title>
+   
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #111827;
+            color: #f3f4f6;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+        }
+
+        .navbar {
+            width: 100%;
+            margin-bottom: 2rem;
+        }
+
+        .navbar ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap; 
+        }
+
+        .navbar li {
+            margin: 0.25rem 0.5rem;
+        }
+
+        .navbar a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.25rem;
+            transition: all 0.2s ease;
+        }
+
+        .navbar a:hover {
+            color: #ffffff;
+            background-color: #1f2937;
+            box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        header h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.1), 0 0 20px rgba(139, 92, 246, 0.3);
+        }
+
+        header .subtitle {
+            font-size: 1.125rem;
+            color: #9ca3af;
+        }
+
+        .events-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .event-card {
+            background-color: #1f2937;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            scroll-margin-top: 2rem; 
+            transition: box-shadow 0.3s ease; 
+        }
+
+        /* --- Removed leftover rules --- */
+
+        .event-card:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), 0 0 25px rgba(139, 92, 246, 0.4);
+        }
+
+        .event-card img {
+            width: 100%;
+            height: 40rem;
+        }
+
+        #apollo-11-img {
+            object-position: center 5%;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: #ffffff;
+        }
+
+        .card-content p {
+            color: #d1d5db;
+            line-height: 1.625;
+            overflow: hidden;
+            max-height: 4.875rem; 
+        }
+
+        .card-content p:hover {
+            max-height: 30rem;
+        }
+
+        footer {
+            text-align: center;
+            color: #6b7280;
+            margin-top: 4rem;
+            padding-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .navbar ul {
+                flex-direction: column; 
+            }
+
+            .navbar li {
+                margin: 0.5rem 0; 
+            }
+
+            .event-card img {
+                height: 25rem; 
+            }
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#sputnik">Sputnik 1</a></li>
+                <li><a href="#gagarin">First Human</a></li>
+                <li><a href="#apollo">Moon Landing</a></li>
+                <li><a href="#shuttle">Space Shuttle</a></li>
+                <li><a href="#iss">ISS</a></li>
+                <li><a href="#jwst">JWST</a></li>
+            </ul>
+        </nav>
+
+        <header>
+            <h1>The History of Space Travel</h1>
+            <p class="subtitle">Key milestones in humanity's journey to the stars.</p>
+        </header>
+
+        <main class="events-grid">
+
+            <div class="event-card" id="sputnik">
+                <img src="https://media.sciencephoto.com/image/s7700011/800wm" 
+                     alt="Artwork of Sputnik 1">
+                <div class="card-content">
+                    <h2>Sputnik 1 (1957)</h2>
+                    <p>
+                        Sputnik 1, the first artificial Earth satellite, was launched into an elliptical low Earth orbit by the Soviet Union on 4 October 1957. This pivotal event officially began the Space Age. The satellite itself was a simple 58 cm (23 in) polished metal sphere with four external radio antennas to broadcast radio pulses. While its scientific capabilities were limited to tracking and studying the ionosphere, its 'beep-beep' signal was heard by radio operators worldwide. The successful launch sent a shockwave across the globe, particularly in the United States, demonstrating Soviet technological prowess and triggering the intense Space Race.
+                    </p>
+                </div>
+            </div>
+
+            <div class="event-card" id="gagarin">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPltCyGFieb6K4yIg1wlSsCeGjEj5tQgxO4Q&s" 
+                     alt="Yuri Gagarin posing in his spacesuit">
+                <div class="card-content">
+                    <h2>First Human in Space (1961)</h2>
+                    <p>
+                        On April 12, 1961, Soviet cosmonaut Yuri Gagarin made history as the first human to journey into outer space. He orbited the Earth aboard the Vostok 1 capsule, a fully automated spacecraft, as Gagarin had no manual controls. His historic flight lasted 108 minutes from launch to landing, completing one full orbit at an altitude of over 300 km. Gagarin's famous words upon seeing the Earth from space were, "The Earth is blue. How wonderful. It is amazing." This mission was a monumental victory for the Soviet space program, cementing their early lead in the Space Race and turning Gagarin into a global hero.
+                    </p>
+                </div>
+            </div>
+
+            <div class="event-card" id="apollo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/800px-Aldrin_Apollo_11_original.jpg" 
+                     alt="Buzz Aldrin on the Moon, with Neil Armstrong reflected in his visor"
+                     id="apollo-11-img">
+                <div class="card-content">
+                    <h2>Apollo 11 Moon Landing (1969)</h2>
+                    <p>
+                        The Apollo 11 mission, launched by NASA on July 16, 1969, represented the culmination of a decade of intense effort and was the first spaceflight to land humans on the Moon. Four days later, on July 20, Commander Neil Armstrong and Lunar Module Pilot Buzz Aldrin landed the 'Eagle' in the Sea of Tranquility. Armstrong became the first person to step onto the lunar surface, with the historic words, "That's one small step for [a] man, one giant leap for mankind." Aldrin joined him minutes later. They spent over 21 hours on the lunar surface, collecting 21.5 kg of lunar material, while Michael Collins piloted the 'Columbia' Command Module in orbit. The mission fulfilled President John F. Kennedy's 1961 goal of landing a man on the Moon and returning him safely to Earth.
+                    </p>
+                </div>
+            </div>
+
+            <div class="event-card" id="shuttle">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/lede-1620061877.jpg?crop=1.00xw:0.798xh;0,0.0578xh&resize=2048:*" 
+                     alt="The Space Shuttle orbiter in space">
+                <div class="card-content">
+                    <h2>First Space Shuttle (1981)</h2>
+                    <p>
+                        A new era in space flight began on April 12, 1981, (exactly 20 years after Gagarin's flight) with the launch of Space Shuttle Columbia (STS-1). It was humankind's first reusable spacecraft, a revolutionary concept designed to launch like a rocket and land like a glider. Commanded by veteran astronaut John Young and piloted by rookie Robert Crippen, this maiden voyage was the first time a new American spacecraft was launched with a crew on its first flight. The mission's success proved the viability of the Space Transportation System (STS), which became the workhorse of NASA for 30 years. The shuttle fleet deployed critical satellites like the Hubble Telescope, conducted groundbreaking scientific research, and was instrumental in constructing the International Space Station.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="event-card" id="iss">
+                <img src="https://www.nasa.gov/wp-content/uploads/2023/03/1998_december_iss_-_node_1_unity_and_zarya.jpg?w=1041" 
+                     alt="The ISS Zarya and Unity modules in 1998">
+                <div class="card-content">
+                    <h2>International Space Station (1998)</h2>
+                    <p>
+                        The International Space Station (ISS) stands as the largest and most complex space station ever constructed, a monumental feat of engineering and international cooperation. It is a collaborative project of five space agencies: NASA (USA), Roscosmos (Russia), JAXA (Japan), ESA (Europe), and CSA (Canada). Construction began in orbit with the launch of the Russian 'Zarya' module in 1S98, followed by the American 'Unity' module. The station has been continuously inhabited by rotating crews of astronauts and cosmonauts since November 2, 2000. It serves as a vital microgravity research laboratory for science and technology development, orbiting the Earth at an altitude of about 400 km and completing a lap approximately every 93 minutes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="event-card" id="jwst">
+                <img src="https://cdn.mos.cms.futurecdn.net/z8sf5yaERm5hCoeAaikmSX.jpg" 
+                     alt="An artist's rendering of the James Webb Space Telescope in space">
+                <div class="card-content">
+                    <h2>James Webb Space Telescope (2021)</h2>
+                    <p>
+                        Launched on December 25, 2021, from French Guiana, the James Webb Space Telescope (JWST) is a large and powerful space telescope ever built. A successor to the Hubble Space Telescope, JWST is designed to observe the universe in the infrared spectrum. This allows it to see through clouds of dust and gas that obscure visible light, enabling it to study the earliest stars and galaxies that formed just after the Big Bang. Its massive, 6.5-meter gold-plated mirror unfolded in space during a complex deployment sequence. Now at its observation point 1.5 million km from Earth, JWST is also characterizing the atmospheres of exoplanets, searching for signs of potential habitability and revolutionizing our understanding of the cosmos.
+                    </p>
+                </div>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>A journey through humanity's greatest adventure.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
